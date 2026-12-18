@@ -4,13 +4,11 @@ Storm: A Live Environment for Interacting and Extensible Languages
 Getting started
 ---------------
 
-The artifact is hosted at
-<https://gitlab.liu.se/storm-lang/artifacts/programming-2027>. The GitLab
-instance is hosted at my institution. However, it is maintained by the IT
-department and I thereby do not have access to any logs. I initially attempted
-to upload it to GitHub, but this failed as they have a file limit of 100 MB (the
-OCI image is 250 MB). Git LFS could be used, but we wanted to keep to standard
-tools in case reviewers wish to clone the entire repository.
+The artifact is hosted at two locations:
+- <https://github.com/fstromback/programming-2027>
+- <https://gitlab.liu.se/storm-lang/artifacts/programming-2027>
+
+Both contain the same data, but the former uses Git LFS for storing the OCI image.
 
 At the time of submission, the artifact files in the repository have the following
 SHA-256 hashes:
@@ -20,7 +18,6 @@ SHA-256 hashes:
 000a34d9b2bc6ddffe33a8c7e9a2065a27a16696e8d272089757492a6bbc7575  storm_mps_arm64.tar.gz
 883a1104263c36432a4722781b3f1c5a64a37ef4ecf254a452a07a31e1c52ed4  storm_mps_win32.zip
 3af7b84889e81a8a9039417f889bbd65d125eb94cc906387cfe9510c3b2becf8  storm_mps_win64.zip
-
 
 Two versions of the artifact are available. (1) a container for x86_64/amd64
 usable with e.g. Podman, and (2) stand-alone binaries for Linux (x86_64, arm64)
